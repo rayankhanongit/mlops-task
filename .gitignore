@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+metrics.json
+run.log
+
+.vscode/
+
+.DS_Store
